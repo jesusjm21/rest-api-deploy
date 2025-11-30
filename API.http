@@ -1,0 +1,24 @@
+//RECUPERAR PELICULAS
+GET http://[::1]:1234/movies
+###
+//RECUPERAR PELICULA POR ID
+GET http://[::1]:1234/movies/c8a7d63f-3b04-44d3-9d95-8782fd7dcfaf
+###
+//RECUPERAR PELICULAS POR GENERO
+###
+GET http://[::1]:1234/movies?genre=action
+###
+//CREAR UNA PELICULA CON POST
+
+POST  http://[::1]:1234/movies
+Content-Type: application/json 
+
+{
+  "title": "Avatar",
+  "year": 2009,
+  "director": "James Cameron",
+  "duration": 162,
+  "poster": "https://i.etsystatic.com/35681979/r/il/dfe3ba/3957859451/il_fullxfull.3957859451_h27r.jpg",
+  "genre": ["Action", "Adventure", "Fantasy"],
+  "rate": 8.8
+}
